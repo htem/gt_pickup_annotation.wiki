@@ -1,7 +1,7 @@
 Welcome to the gt_pickup_annotation wiki!
 
 **Beginning a New Dataset**
-1. Locate GenGridTape.m and writeJson_template.m
+1. Locate and open roi_generation_tutorial_annotation.m and roi_generation_tutorial_writejson.m
 2. In the command window, run the following:
 `copyfile GenGridTape.m GridTapeAlign_[your dataset].m`
 `copyfile writeJson_template.m writeJson_[your dataset].m`
