@@ -3,7 +3,7 @@ Welcome to the gt_pickup_annotation wiki!
 **Beginning a New Dataset**
 1. Create a `roi_generation` folder inside your dataset folder. 
 2. Copy `preparation_annotation.sh` into `roi_generation`. Run the script with the name of the folder that contains ROI images. 
-> $ prepare_annotation.sh <name of ROI image folder>
+   > $ prepare_annotation.sh [name of ROI image folder]
 3. The script will have created 5 new folders and default masks to start the annotation GUI
    * img_links
    * masks (ROI masks)
